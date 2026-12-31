@@ -1,0 +1,460 @@
+{
+  "initial": "bism",
+  "slides": 60,
+  "webgl": true,
+  "visits": 60,
+  "selectedModeRoutes": 25,
+  "failed": [],
+  "network": [],
+  "errs": [],
+  "consoleErrors": [],
+  "pn": [
+    "-1.00 V",
+    "0.50 V"
+  ],
+  "pythonLinks": 2,
+  "bellStates": [
+    {
+      "state": {
+        "current": 0,
+        "contact": false,
+        "emitter": false,
+        "collector": false,
+        "run": false,
+        "amp": 0.55,
+        "active": false,
+        "objects": 7,
+        "renderer": true
+      },
+      "camera": {
+        "position": [
+          3.55,
+          2.55,
+          4.7
+        ],
+        "target": [
+          0.04,
+          1.12,
+          -1.18
+        ],
+        "people": [
+          {
+            "kind": "bardeen",
+            "loaded": true
+          },
+          {
+            "kind": "brattain",
+            "loaded": true
+          },
+          {
+            "kind": "shockley",
+            "loaded": true
+          }
+        ]
+      },
+      "labels": 12
+    },
+    {
+      "state": {
+        "current": 1,
+        "contact": false,
+        "emitter": false,
+        "collector": false,
+        "run": false,
+        "amp": 0.55,
+        "active": false,
+        "objects": 7,
+        "renderer": true
+      },
+      "camera": {
+        "position": [
+          1.4299999999999995,
+          1.83,
+          1.4499999999999993
+        ],
+        "target": [
+          -0.37000000000000005,
+          0.9900000000000001,
+          -0.7400000000000001
+        ],
+        "people": [
+          {
+            "kind": "bardeen",
+            "loaded": true
+          },
+          {
+            "kind": "brattain",
+            "loaded": true
+          },
+          {
+            "kind": "shockley",
+            "loaded": true
+          }
+        ]
+      },
+      "labels": 12
+    },
+    {
+      "state": {
+        "current": 2,
+        "contact": true,
+        "emitter": false,
+        "collector": false,
+        "run": false,
+        "amp": 0.55,
+        "active": false,
+        "objects": 7,
+        "renderer": true
+      },
+      "camera": {
+        "position": [
+          -1.65,
+          2.12,
+          -1.5499999999999998
+        ],
+        "target": [
+          -3.49,
+          1.49,
+          -3.1399999999999997
+        ],
+        "people": [
+          {
+            "kind": "bardeen",
+            "loaded": true
+          },
+          {
+            "kind": "brattain",
+            "loaded": true
+          },
+          {
+            "kind": "shockley",
+            "loaded": true
+          }
+        ]
+      },
+      "labels": 12
+    },
+    {
+      "state": {
+        "current": 3,
+        "contact": true,
+        "emitter": false,
+        "collector": false,
+        "run": false,
+        "amp": 0.55,
+        "active": false,
+        "objects": 7,
+        "renderer": true
+      },
+      "camera": {
+        "position": [
+          1.6700000000000002,
+          1.8599999999999999,
+          1.3900000000000001
+        ],
+        "target": [
+          -0.16,
+          1.08,
+          -0.82
+        ],
+        "people": [
+          {
+            "kind": "bardeen",
+            "loaded": true
+          },
+          {
+            "kind": "brattain",
+            "loaded": true
+          },
+          {
+            "kind": "shockley",
+            "loaded": true
+          }
+        ]
+      },
+      "labels": 12
+    },
+    {
+      "state": {
+        "current": 4,
+        "contact": true,
+        "emitter": true,
+        "collector": true,
+        "run": true,
+        "amp": 0.55,
+        "active": true,
+        "objects": 7,
+        "renderer": true
+      },
+      "camera": {
+        "position": [
+          0.5000000000000002,
+          2.17,
+          2.9300000000000015
+        ],
+        "target": [
+          0.04,
+          1.13,
+          -1.32
+        ],
+        "people": [
+          {
+            "kind": "bardeen",
+            "loaded": true
+          },
+          {
+            "kind": "brattain",
+            "loaded": true
+          },
+          {
+            "kind": "shockley",
+            "loaded": true
+          }
+        ]
+      },
+      "labels": 12
+    },
+    {
+      "state": {
+        "current": 5,
+        "contact": true,
+        "emitter": true,
+        "collector": true,
+        "run": true,
+        "amp": 0.55,
+        "active": true,
+        "objects": 7,
+        "renderer": true
+      },
+      "camera": {
+        "position": [
+          1.5399999999999996,
+          2.0299999999999994,
+          0.34999999999999964
+        ],
+        "target": [
+          3.3999999999999986,
+          1.21,
+          -2.4
+        ],
+        "people": [
+          {
+            "kind": "bardeen",
+            "loaded": true
+          },
+          {
+            "kind": "brattain",
+            "loaded": true
+          },
+          {
+            "kind": "shockley",
+            "loaded": true
+          }
+        ]
+      },
+      "labels": 12
+    }
+  ],
+  "routeTests": [
+    {
+      "id": "market",
+      "m": 0,
+      "cap": "فروش جهانی به میلیارد دلار، خط‌چین پیش‌بینی سالانه است",
+      "canvas": 0,
+      "svg": 4,
+      "stage": 7731
+    },
+    {
+      "id": "market",
+      "m": 1,
+      "cap": "اختلاف نسبت به پیش‌بینی، با مبنای 500 میلیارد دلار",
+      "canvas": 0,
+      "svg": 4,
+      "stage": 2573
+    },
+    {
+      "id": "economy",
+      "m": 0,
+      "cap": "منحنی‌های تاریخی و امتداد خط‌چین تا افق پیش‌بینی 2020",
+      "canvas": 0,
+      "svg": 4,
+      "stage": 6376
+    },
+    {
+      "id": "drivers",
+      "m": 0,
+      "cap": "مقایسهٔ فروش نهایی 2025 با پیش‌بینی 1 دسامبر 2026",
+      "canvas": 0,
+      "svg": 4,
+      "stage": 4367
+    },
+    {
+      "id": "crystal",
+      "m": 0,
+      "cap": "رنگ طلایی اتم مرکزی و سبز چهار همسایهٔ نزدیک آن را نشان می‌دهد",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 2254
+    },
+    {
+      "id": "crystal",
+      "m": 1,
+      "cap": "برش (100) و جایگاه اتم‌های درون صفحه",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1390
+    },
+    {
+      "id": "crystal",
+      "m": 2,
+      "cap": "برش (110) و ردیف‌های اتمی روی صفحه",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1339
+    },
+    {
+      "id": "crystal",
+      "m": 3,
+      "cap": "برش (111) در شبکهٔ الماسی",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1390
+    },
+    {
+      "id": "scale",
+      "m": 0,
+      "cap": "ویفر سیلیکون و ردیف‌های تکراری مدار",
+      "canvas": 1,
+      "svg": 4,
+      "stage": 943
+    },
+    {
+      "id": "scale",
+      "m": 1,
+      "cap": "دای و پدهای فلزی اتصال",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1838
+    },
+    {
+      "id": "scale",
+      "m": 2,
+      "cap": "گیت از پشت اکسید، جریان میان سورس و درین را کنترل می‌کند",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 3458
+    },
+    {
+      "id": "scale",
+      "m": 3,
+      "cap": "طلایی، سبز و آبی همگی سیلیکون‌اند. رنگ نشان‌دهندهٔ جایگاه است",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 2245
+    },
+    {
+      "id": "scale",
+      "m": 4,
+      "cap": "الکترون به چپ می‌رود و جای خالی آن به راست جابه‌جا می‌شود",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 2634
+    },
+    {
+      "id": "pn",
+      "m": 0,
+      "cap": "پیوند ناگهانی سیلیکون در 300 K، تقریب ناحیهٔ تهی",
+      "canvas": 0,
+      "svg": 2,
+      "stage": 15730
+    },
+    {
+      "id": "mask",
+      "m": 0,
+      "cap": "چیدمان نمونهٔ مستقل برای آموزش لایه‌ها، نه ماسک 4004",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1437
+    },
+    {
+      "id": "mask",
+      "m": 1,
+      "cap": "لایه‌های تفکیک‌شده با بزرگ‌نمایی فاصلهٔ عمودی",
+      "canvas": 1,
+      "svg": 7,
+      "stage": 2704
+    },
+    {
+      "id": "mask",
+      "m": 2,
+      "cap": "شماتیک نمونهٔ مستقل، با چرخ ماوس و کشیدن کاوش کنید",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1147
+    },
+    {
+      "id": "bell",
+      "m": 0,
+      "cap": "بازسازی آموزشی فضای آزمایشگاه بل",
+      "canvas": 1,
+      "svg": 6,
+      "stage": 3827
+    },
+    {
+      "id": "bell",
+      "m": 1,
+      "cap": "میز آزمایش و دستگاه اندازه‌گیری",
+      "canvas": 1,
+      "svg": 6,
+      "stage": 3822
+    },
+    {
+      "id": "bell",
+      "m": 2,
+      "cap": "فنر فشار، گوه و دو تماس طلا",
+      "canvas": 1,
+      "svg": 6,
+      "stage": 4081
+    },
+    {
+      "id": "firstmos",
+      "m": 0,
+      "cap": "ریزنگارهٔ نمونهٔ اولیه از آزمایشگاه بل",
+      "canvas": 0,
+      "svg": 1,
+      "stage": 1891
+    },
+    {
+      "id": "firstmos",
+      "m": 1,
+      "cap": "نمای برش در حالت خاموش",
+      "canvas": 1,
+      "svg": 4,
+      "stage": 2791
+    },
+    {
+      "id": "cpu",
+      "m": 0,
+      "cap": "بستهٔ سرامیکی با 16 پایه",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 1385
+    },
+    {
+      "id": "cpu",
+      "m": 1,
+      "cap": "دای و سیم‌های اتصال به پایه‌ها",
+      "canvas": 1,
+      "svg": 5,
+      "stage": 2225
+    },
+    {
+      "id": "cpu",
+      "m": 2,
+      "cap": "تصویرسازی آموزشی از سطح تراشه، عکس اصلی در منبع",
+      "canvas": 0,
+      "svg": 1,
+      "stage": 3047
+    }
+  ]
+}

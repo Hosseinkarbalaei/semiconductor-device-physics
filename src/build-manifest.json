@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "artifact": "Semiconductor-Devices.html",
+  "size_bytes": 8622389,
+  "sha256": "cff25c76b869c9cd2074ae03db267ba22f5c47791412ec8ce46069690575adfb",
+  "parts": [
+    {
+      "path": "src/shell/00-before.html"
+    },
+    {
+      "path": "src/styles/presentation.css"
+    },
+    {
+      "path": "src/shell/01-before.html"
+    },
+    {
+      "path": "src/styles/responsive.css"
+    },
+    {
+      "path": "src/shell/02-before.html"
+    },
+    {
+      "path": "src/assets/registry-prefix.js"
+    },
+    {
+      "path": "src/assets/registry.json"
+    },
+    {
+      "path": "src/runtime/presentation.bundle.js"
+    },
+    {
+      "path": "src/shell/03-before.html"
+    },
+    {
+      "path": "src/runtime/bell-prefix.js"
+    },
+    {
+      "path": "src/labs/bell-lab.html",
+      "encoding": "base64"
+    },
+    {
+      "path": "src/runtime/bell-integration.js"
+    },
+    {
+      "path": "src/shell/04-end.html"
+    }
+  ]
+}

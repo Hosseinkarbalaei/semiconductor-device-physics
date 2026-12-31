@@ -1,0 +1,13 @@
+{
+  "bias_v": 0.0,
+  "built_in_v": 0.7501556397126562,
+  "depletion_voltage_v": 0.7501556397126562,
+  "total_width_um": 0.3482387758465426,
+  "p_width_um": 0.27859102067723407,
+  "n_width_um": 0.06964775516930852,
+  "p_charge_c_cm2": -4.46302815124929e-08,
+  "n_charge_c_cm2": 4.46302815124929e-08,
+  "peak_field_v_cm": 43082.83234048728,
+  "junction_capacitance_f_cm2": 2.9747347850099696e-08,
+  "integrated_field_drop_v": 0.7501556397126563
+}

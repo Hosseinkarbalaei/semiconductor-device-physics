@@ -1,0 +1,12 @@
+/* Responsive frame, keeping uniform x/y scaling rather than stretching graphics. */
+#screen{--extra-h:0px;--extra-w:0px}#screen main:not(.start):not(.cover){height:calc(738px + var(--extra-h));}
+#screen main.reg .figure{height:calc(678px + var(--extra-h)*.72);max-height:100%}
+#screen main.reg .stage{max-height:calc(611px + var(--extra-h)*.72)}
+#screen main.cover{height:calc(852px + var(--extra-h))}
+#screen main.cover .figure{height:calc(740px + var(--extra-h)*.72)}
+#screen main.cover .stage{max-height:calc(730px + var(--extra-h)*.72)}
+#screen .start{height:100%;width:100%}
+#screen main:not(.reg):not(.cover):not(.start){padding-top:calc(28px + var(--extra-h)*.22)}
+#screen .pane{width:calc(100% - 72px);height:calc(100% - 42px)}
+#screen .pins b{max-width:37%;min-height:34px;white-space:normal;line-height:1.28;padding:6px 10px;display:block;overflow-wrap:break-word;text-align:center}
+#screen .pins b[style*="display: none"]{display:none}

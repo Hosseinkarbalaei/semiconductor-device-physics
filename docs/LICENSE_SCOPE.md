@@ -1,0 +1,3 @@
+# License scope
+
+The MIT grant in the repository LICENSE applies **only to the original authored software code** by Hossein Karbalaei Hadi (2026): the original computational, build, assembly, and authored runtime code. The license is not a blanket grant for instructional prose, documentation (except software documentation inseparably accompanying the licensed code), original diagrams/artwork, datasets, or assets. Educational text, standalone documentation and original visual works remain separately reserved unless expressly licensed. Bundled upstream assets/software/fonts retain their own notices and license terms. The terms of third-party materials are unaffected. See ASSET-INVENTORY.md and LICENSES/THIRD-PARTY-NOTICES.txt.

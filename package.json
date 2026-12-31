@@ -1,0 +1,12 @@
+{
+  "name": "semiconductor-device-physics",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline Persian educational semiconductor device physics presentation and Python analytical companion.",
+  "scripts": {
+    "build": "python scripts/build.py",
+    "test": "python -m unittest discover -s python -v",
+    "verify": "python scripts/verify.py",
+    "test:browser": "node qa/browser-smoke.cjs"
+  }
+}

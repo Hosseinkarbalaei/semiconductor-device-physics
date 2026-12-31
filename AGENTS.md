@@ -1,0 +1,3 @@
+# Repository guidance
+
+Read README, docs/ARCHITECTURE.md, docs/PROJECT_STATE.md, ASSET-INVENTORY.md and docs/LICENSE_SCOPE.md before changes. Original code is MIT; respect separate educational text and third-party terms. Do not copy proprietary sources or add private data. Preserve scientific caveats, RTL readability, keyboard controls, offline operation and source integrity. Use tests and report actual results, not estimates. Build byte-identically from the manifest; a different artifact requires a reviewed manifest update. Prefer appropriate tools for each task instead of arbitrary language additions.
