@@ -2,21 +2,28 @@
 
 # Semiconductor Devices | Physics in Motion
 
+![Original conceptual project cover](docs/media/project-poster.svg)
+
+*Original conceptual cover; not an application screenshot.*
+
+[![CI](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/actions/workflows/ci.yml)
+
+
 **Hossein Karbalaei Hadi** · Electrical engineering · Interactive scientific education
 
 ![Crystal explorer in the public edition](docs/media/crystal-explorer.png)
 
 A standalone Persian teaching presentation with 60 slides, original scientific diagrams, animated charts, interactive device models, and an explorable historical reconstruction of the Bell Labs point-contact transistor experiment. The public edition excludes copyrighted source documents and unlicensed visual material, substituting original educational diagrams and external references. The historical scenes are educational reconstructions, not documented photographs, TCAD simulations or verified replicas.
 
-## Try it
+## Try it — [v0.1.0](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/releases/tag/v0.1.0)
 
 | Deliverable | Use |
 | --- | --- |
-| Portable offline ZIP | Extract the **entire** archive; open `Semiconductor-Devices.html` in Chrome or Edge. Keep the accompanying `python/` folder next to it. |
-| Source ZIP | Rebuild the same HTML from the extracted repository using Python. |
+| [Portable offline ZIP (4.47 MB)](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/releases/download/v0.1.0/semiconductor-device-physics-v0.1.0-offline.zip) | Extract the **entire** archive; open `Semiconductor-Devices.html` in Chrome or Edge. Keep the accompanying `python/` folder next to it. |
+| [Source ZIP (4.88 MB)](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/releases/download/v0.1.0/semiconductor-device-physics-v0.1.0-source.zip) | Rebuild the same HTML from the extracted repository using Python. |
 | Numerical companion | Run the analytic p–n model without any external dependencies. |
 
-The release downloads, when attached, are under [Releases](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/releases). Source archives generated automatically by GitHub are not the portable runnable ZIP.
+The [v0.1.0 release](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/releases/tag/v0.1.0) contains both verified packages and [SHA256SUMS.txt](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/releases/download/v0.1.0/SHA256SUMS.txt). GitHub-generated source archives are for development, not the portable runnable ZIP. The tagged commit is `a747ed4`; [hosted build and model CI](https://github.com/Hosseinkarbalaei/semiconductor-device-physics/actions/runs/52928419808) completed successfully.
 
 **Controls:** Space/arrow keys, fullscreen, slide index, contextual controls. The numerical models and visual modules explain physical principles rather than reproduce a commercial device or predict fabrication outcomes.
 
@@ -56,6 +63,17 @@ The Python model independently calculates the abrupt silicon p–n depletion app
 | `LICENSES/` | Third-party notices |
 
 This is a byte-reproducible source snapshot: the assembly pieces include generated upstream bundles. It is not claimed to contain every upstream editable authoring module or project file. Future work will extract stable scientific/data and renderer APIs where beneficial.
+
+## Evidence and limitations
+
+| Capability | Verified evidence at v0.1.0 |
+| --- | --- |
+| Offline presentation | 60 slide routes and 25 selected mode routes in actual Chromium; zero unexpected HTTP(S) requests or JavaScript/console errors. |
+| Bell reconstruction | Six selected lab stages exercised; educational reconstruction, not a historical recording. |
+| Analytical p–n model | Five unit tests and reproducible CSV/JSON sweep; physical assumptions stated. |
+| Build integrity | Source ZIP rebuilds the exact HTML; artifact SHA checks and hosted CI passed. |
+
+See [recorded browser results](qa/actual-browser-results.json) and [verification](docs/QA.md). These are targeted functional/numerical checks, not full device measurements, TCAD, scientific peer review or a comprehensive mobile/accessibility audit.
 
 ## Quality and licensing
 
